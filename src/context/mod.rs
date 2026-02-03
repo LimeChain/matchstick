@@ -495,7 +495,7 @@ impl<C: Blockchain> MatchstickInstanceContext<C> {
             }
         } else {
             logging::error!(
-                "(assert.dataSourceCoutn) No template with name '{}' found.",
+                "(assert.dataSourceCount) No template with name '{}' found.",
                 template_name
             );
             return Ok(false);
@@ -664,7 +664,7 @@ impl<C: Blockchain> MatchstickInstanceContext<C> {
             }
         } else {
             logging::error!(
-                "(assert.dataSourceCoutn) No template with name '{}' found.",
+                "(assert.dataSourceCount) No template with name '{}' found.",
                 template_name
             );
             return Ok(false);
@@ -1033,7 +1033,7 @@ impl<C: Blockchain> MatchstickInstanceContext<C> {
 
             if !fn_arg.type_check(&param_type) {
                 return Err(anyhow!(
-                    "createMockedFunction `{}` parameters mismatch at position {}:\nExpected: {:?}\nRecieved: {:?}\n",
+                    "createMockedFunction `{}` parameters mismatch at position {}:\nExpected: {:?}\nReceived: {:?}\n",
                     fn_name,
                     index + 1,
                     param_type,
