@@ -2,7 +2,7 @@ use std::fmt::{self, Write};
 
 use colored::Colorize;
 
-/// Controls the amount of indentation added and substracted.
+/// Controls the amount of indentation added and subtracted.
 static MARGIN: usize = 2;
 /// Current indentation when logging.
 pub static mut INDENT: usize = 0;
