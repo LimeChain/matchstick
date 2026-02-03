@@ -18,7 +18,7 @@ impl MatchstickConfig {
         }
     }
 
-    /// Creates a new MatchstickConfig from the passed matchstcik config.
+    /// Creates a new MatchstickConfig from the passed matchstick config.
     /// If the config does not exist or keys are missing, returns the default values
     pub fn from(path: &str) -> MatchstickConfig {
         let mut config = MatchstickConfig::new();
