@@ -26,7 +26,7 @@ use crate::{context::MatchstickInstanceContext, logging, subgraph_store::MockSub
 
 /// The Matchstick Instance is simply a wrapper around WASM Instance and
 pub struct MatchstickInstance<C: Blockchain> {
-    /// Handle to WASM Instace.
+    /// Handle to WASM Instance.
     pub instance: wasmtime::Instance,
 
     pub instance_ctx: Rc<RefCell<Option<MatchstickInstanceContext<C>>>>,
