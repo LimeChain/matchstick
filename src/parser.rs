@@ -55,7 +55,7 @@ fn extract_vec(value: &Value, key: &str) -> Sequence {
         .to_vec()
 }
 
-/// Extracts the sources declared under dataSources or templates in the subraph.yaml
+/// Extracts the sources declared under dataSources or templates in the subgraph.yaml
 fn parse_sources(path: &str) -> Sequence {
     let subgraph_yaml = parse_yaml(path);
 
@@ -118,7 +118,7 @@ pub fn collect_templates(path: &str) -> Vec<(String, String)> {
         .collect()
 }
 
-/// Extracts the schema location from subraph.yaml
+/// Extracts the schema location from subgraph.yaml
 /// Will panic if the `schema` or `file` key is missing
 pub fn get_schema_location(path: &str) -> String {
     let subgraph_yaml = parse_yaml(path);
