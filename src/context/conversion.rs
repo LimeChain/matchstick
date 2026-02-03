@@ -81,7 +81,7 @@ pub(crate) fn get_token_value(token: Token) -> Value {
 }
 
 /// Collects the arguments types from the function signature and returns a Vec
-/// Because the arguments could be tuples, it's not possible jus to split on every comma
+/// Because the arguments could be tuples, it's not possible just to split on every comma
 /// so we count the open parentheses and only split when there are none currently open.
 pub(crate) fn collect_types(arg_str: &str) -> Vec<String> {
     let mut arg_types: Vec<String> = vec![];
